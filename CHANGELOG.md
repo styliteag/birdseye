@@ -7,8 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Added
--
+### Fixed
+- birdseye-web: a policy created from the access matrix without a typed
+  name is now called `<Source>-><Destination>` instead of
+  `<Source> -> <Destination>`, matching naming conventions that avoid
+  spaces. The rule name follows. Typed names are left as entered.
 
 ## [1.1.0] - 2026-10-05
 
