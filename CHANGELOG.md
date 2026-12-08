@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+-
+
+## [1.1.1] - 2026-12-08
+
 ### Fixed
 - birdseye-web: a policy created from the access matrix without a typed
   name is now called `<Source>-><Destination>` instead of
