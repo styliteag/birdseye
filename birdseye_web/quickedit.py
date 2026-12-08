@@ -56,7 +56,7 @@ def allow_policy(
         target = {"destination_resource": {"id": dst_id, "type": "peer"}}
     else:
         raise PayloadError(f"cannot grant access to {dst_key!r}")
-    title = name.strip() or f"{names.get(src_id, src_id)} -> {names.get(dst_id, dst_id)}"
+    title = name.strip() or f"{names.get(src_id, src_id)}->{names.get(dst_id, dst_id)}"
     rule = build_rule(
         name=title,
         sources=[src_id],

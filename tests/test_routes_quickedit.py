@@ -48,7 +48,7 @@ def test_allow_preview_then_confirm(client, nb):
     assert done.headers["HX-Trigger"] == "matrix-changed"
     method, path, body = nb.writes[-1]
     assert (method, path) == ("POST", "policies")
-    assert body["name"] == "Servers -> Admins"
+    assert body["name"] == "Servers->Admins"
     assert body["rules"][0]["ports"] == ["443"]
 
 

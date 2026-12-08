@@ -8,7 +8,7 @@ GROUPS = {"A": "Admins", "B": "Servers"}
 
 def test_allow_group_to_group():
     body = allow_policy("g:A", "g:B", names=GROUPS, protocol="tcp", ports="22")
-    assert body["name"] == "Admins -> Servers"
+    assert body["name"] == "Admins->Servers"
     r = body["rules"][0]
     assert r["sources"] == ["A"] and r["destinations"] == ["B"]
     assert r["ports"] == ["22"] and body["enabled"] is True
