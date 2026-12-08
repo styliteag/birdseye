@@ -10,3 +10,4 @@ state.json
 cron.env
 .coverage
 .dev/
+.claude/settings.local.json
